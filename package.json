@@ -7,6 +7,9 @@
   "engines": {
     "node": ">=22"
   },
+  "bin": {
+    "nuhk-style-check": "bin/nuhk-style-check.mjs"
+  },
   "exports": {
     "./tokens.css": "./dist/tokens.css",
     "./theme": {
@@ -22,12 +25,14 @@
   },
   "files": [
     "dist",
+    "bin",
     "lib",
     "templates",
-    "tokens.json"
+    "tokens.json",
+    "LAYOUT.md"
   ],
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node --test test/*.test.mjs"
+    "test": "node --test test/*.test.mjs && node bin/nuhk-style-check.mjs templates bin lib scripts"
   }
 }
