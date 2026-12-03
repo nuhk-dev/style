@@ -73,6 +73,6 @@ test("the CLI exits 1 on a path that does not exist", () => {
 });
 
 test("the repo passes its own check", () => {
-  const out = execFileSync(process.execPath, ["bin/nuhk-style-check.mjs", "templates", "bin", "lib", "scripts", "dist"], { cwd: root, encoding: "utf8" });
+  const out = execFileSync(process.execPath, ["bin/nuhk-style-check.mjs", "templates", "art", "bin", "lib", "scripts", "dist"], { cwd: root, encoding: "utf8" });
   assert.match(out, /file\(s\) clean/);
 });
