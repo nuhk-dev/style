@@ -22,7 +22,13 @@ const cases = {
     "bad/length.css:4: raw length .5em; use var(--token)",
     "bad/length.css:5: raw length 32px; use var(--token)",
     "bad/length.css:6: raw length 22px; use var(--token)",
-    "bad/length.css:8: raw length 600px; use a token",
+    "bad/length.css:8: raw length 700px; use a breakpoint (600px or 1024px)",
+  ],
+  "bad/breakpoint.css": [
+    "bad/breakpoint.css:1: raw length 600px; use var(--token)",
+    "bad/breakpoint.css:2: raw length 1000px; use a breakpoint (600px or 1024px)",
+    "bad/breakpoint.css:5: raw length 600px; use a token",
+    "bad/breakpoint.css:8: raw length 37.5rem; use a breakpoint (600px or 1024px)",
   ],
   "bad/style-attr.html": ["bad/style-attr.html:2: inline style attribute; use a class"],
   "bad/style-element.html": ["bad/style-element.html:2: <style> element; use the generated stylesheet"],
@@ -44,6 +50,10 @@ for (const [file, expected] of Object.entries(cases)) {
 
 test("the check passes clean files", () => {
   assert.deepEqual(run("clean"), []);
+});
+
+test("the check allows exactly the breakpoint widths inside @media", () => {
+  assert.deepEqual(run("clean/media.css"), []);
 });
 
 test("the check passes generated files", () => {

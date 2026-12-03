@@ -3,23 +3,23 @@
 const styles = {
   "light": {
     "body": "margin:0;padding:24px;background:#eef1f6;color:#18223a;font-family:'Figtree', 'Avenir Next', system-ui, sans-serif;font-size:16px;line-height:1.5;",
-    "container": "max-width:520px;margin:0 auto;background:#fbfcfe;border:1px solid #cbd3e1;border-radius:12px;padding:24px;",
-    "heading": "margin:0 0 16px;color:#18223a;font-family:'Bricolage Grotesque', 'Avenir Next', system-ui, sans-serif;font-size:28px;font-weight:650;line-height:1.2;",
+    "container": "max-width:540px;margin:0 auto;background:#fbfcfe;border:1px solid #cbd3e1;border-radius:12px;padding:24px;",
+    "heading": "margin:0 0 16px;color:#18223a;font-family:'Bricolage Grotesque', 'Avenir Next', system-ui, sans-serif;font-size:28px;font-weight:800;line-height:1.1;letter-spacing:-.02em;",
     "text": "margin:0 0 16px;",
-    "button": "display:inline-block;padding:8px 16px;background:#3853b8;color:#fff;border-radius:6px;font-weight:550;text-decoration:none;",
+    "button": "display:inline-block;padding:0 16px;line-height:44px;background:#3853b8;color:#fff;border-radius:8px;font-weight:600;text-decoration:none;",
     "link": "color:#3853b8;",
-    "footer": "margin:24px 0 0;color:#56627c;font-size:13.712px;line-height:1.5;",
-    "muted": "color:#56627c;font-size:13.712px;"
+    "footer": "margin:24px 0 0;color:#56627c;font-size:14px;line-height:1.5;",
+    "muted": "color:#56627c;font-size:14px;"
   },
   "dark": {
     "body": "margin:0;padding:24px;background:#111828;color:#e9eefb;font-family:'Figtree', 'Avenir Next', system-ui, sans-serif;font-size:16px;line-height:1.5;",
-    "container": "max-width:520px;margin:0 auto;background:#192238;border:1px solid #34405b;border-radius:12px;padding:24px;",
-    "heading": "margin:0 0 16px;color:#e9eefb;font-family:'Bricolage Grotesque', 'Avenir Next', system-ui, sans-serif;font-size:28px;font-weight:650;line-height:1.2;",
+    "container": "max-width:540px;margin:0 auto;background:#192238;border:1px solid #34405b;border-radius:12px;padding:24px;",
+    "heading": "margin:0 0 16px;color:#e9eefb;font-family:'Bricolage Grotesque', 'Avenir Next', system-ui, sans-serif;font-size:28px;font-weight:800;line-height:1.1;letter-spacing:-.02em;",
     "text": "margin:0 0 16px;",
-    "button": "display:inline-block;padding:8px 16px;background:#9db2ff;color:#101a3a;border-radius:6px;font-weight:550;text-decoration:none;",
+    "button": "display:inline-block;padding:0 16px;line-height:44px;background:#9db2ff;color:#101a3a;border-radius:8px;font-weight:600;text-decoration:none;",
     "link": "color:#9db2ff;",
-    "footer": "margin:24px 0 0;color:#a3afc8;font-size:13.712px;line-height:1.5;",
-    "muted": "color:#a3afc8;font-size:13.712px;"
+    "footer": "margin:24px 0 0;color:#a3afc8;font-size:14px;line-height:1.5;",
+    "muted": "color:#a3afc8;font-size:14px;"
   }
 };
 export const emailColours = {
@@ -54,7 +54,10 @@ export const emailColours = {
     "box-animal": "#a5e887",
     "box-alarm": "#ff5468",
     "scrim": "rgb(8 14 28 / .6)",
-    "video-tag": "rgb(8 14 28 / .72)"
+    "video-tag": "rgb(8 14 28 / .72)",
+    "flag-blue": "#0072ce",
+    "flag-black": "#000000",
+    "flag-white": "#ffffff"
   },
   "dark": {
     "bg": "#111828",
@@ -87,7 +90,10 @@ export const emailColours = {
     "box-animal": "#a5e887",
     "box-alarm": "#ff5468",
     "scrim": "rgb(8 14 28 / .6)",
-    "video-tag": "rgb(8 14 28 / .72)"
+    "video-tag": "rgb(8 14 28 / .72)",
+    "flag-blue": "#0072ce",
+    "flag-black": "#000000",
+    "flag-white": "#ffffff"
   }
 };
 export const emailElements = Object.keys(styles.light);

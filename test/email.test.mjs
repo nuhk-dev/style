@@ -49,10 +49,11 @@ test("emailStyle covers what the website email uses today", () => {
     assert.ok(emailElements.includes(name), name);
   }
   assert.match(emailStyle("body"), /background:#eef1f6;color:#18223a;/);
-  assert.match(emailStyle("container"), /max-width:520px;margin:0 auto;background:#fbfcfe;border:1px solid #cbd3e1;border-radius:12px;padding:24px;/);
+  assert.match(emailStyle("container"), /max-width:540px;margin:0 auto;background:#fbfcfe;border:1px solid #cbd3e1;border-radius:12px;padding:24px;/);
   assert.equal(emailStyle("link"), "color:#3853b8;");
   assert.equal(emailStyle("link", "dark"), "color:#9db2ff;");
-  assert.match(emailStyle("footer"), /color:#56627c;/);
+  assert.match(emailStyle("footer"), /color:#56627c;font-size:14px;line-height:1.5;/);
+  assert.match(emailStyle("body"), /line-height:1.5;/);
 });
 
 test("emailStyle output is safe inside a double-quoted attribute", () => {

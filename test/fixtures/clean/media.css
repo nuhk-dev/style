@@ -1,0 +1,10 @@
+/* The breakpoint widths from tokens.json, written out because @media cannot read var(). */
+@media (min-width: 600px) {
+  .a { gap: var(--s4); }
+}
+@media (width < 600px) {
+  .a { flex-direction: column; }
+}
+@media (min-width: 1024px) and (prefers-color-scheme: dark) {
+  .a { gap: var(--s5); }
+}
