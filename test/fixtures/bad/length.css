@@ -1,0 +1,10 @@
+.a {
+  padding: 16px;
+  font-size: 1.2rem;
+  margin: .5em;
+  width: calc(100% - 32px);
+  transform: translateX(-22px);
+}
+@media (min-width: 600px) {
+  .b { gap: var(--s2); }
+}

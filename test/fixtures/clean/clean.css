@@ -1,0 +1,12 @@
+/* Colours like #fff and sizes like 16px in comments are fine. */
+.card {
+  background: var(--surface);
+  color: var(--fg);
+  padding: var(--s3) var(--s4);
+  border: var(--hairline) solid var(--line);
+  margin: 0;
+  max-width: var(--max-prose, 65ch);
+  width: calc(100% - 2 * var(--gutter));
+  background-color: transparent;
+}
+#main:hover { color: currentColor; }
