@@ -2,12 +2,16 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { mkdtempSync, readFileSync, readdirSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { join, relative } from "node:path";
+import { fileURLToPath } from "node:url";
 import { build } from "../scripts/build.mjs";
-import { loadTokens, entries, colours, flat, resolve, themeValueOf, inTheme, breakpoints, MARKER_CSS } from "./helpers.mjs";
+import { loadTokens, entries, colours, flat, resolve, themeValueOf, inTheme, breakpoints, MARKER_CSS, MARKER_HTML } from "./helpers.mjs";
 
 const tokens = loadTokens();
 const dist = new URL("../dist/", import.meta.url);
+
+// Every file under a folder, as paths relative to it.
+const filesIn = (dir) => readdirSync(dir, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).map((e) => relative(dir, join(e.parentPath, e.name))).sort();
 
 test("the build is deterministic and matches the committed dist/", () => {
   const a = mkdtempSync(join(tmpdir(), "nuhk-style-a-"));
@@ -15,15 +19,17 @@ test("the build is deterministic and matches the committed dist/", () => {
   const first = build(a);
   const second = build(b);
   assert.deepEqual(first, second);
-  for (const name of readdirSync(a)) {
+  assert.deepEqual(filesIn(a), filesIn(fileURLToPath(dist)), "dist/ has a missing or extra file; run npm run build");
+  for (const name of filesIn(a)) {
     assert.equal(readFileSync(join(a, name), "utf8"), readFileSync(join(b, name), "utf8"), name);
     assert.equal(readFileSync(join(a, name), "utf8"), readFileSync(new URL(name, dist), "utf8"), `dist/${name} is stale; run npm run build`);
   }
 });
 
 test("every generated file starts with the marker", () => {
-  for (const name of readdirSync(dist)) {
-    assert.equal(readFileSync(new URL(name, dist), "utf8").split("\n", 1)[0], MARKER_CSS, name);
+  for (const name of filesIn(fileURLToPath(dist))) {
+    const marker = name.endsWith(".svg") ? MARKER_HTML : MARKER_CSS;
+    assert.equal(readFileSync(new URL(name, dist), "utf8").split("\n", 1)[0], marker, name);
   }
 });
 
