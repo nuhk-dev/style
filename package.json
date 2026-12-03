@@ -1,6 +1,6 @@
 {
   "name": "@nuhk-dev/style",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "The master style guide for Nuhk: tokens, generated CSS, theme and email styles, the spook, and the style check.",
   "license": "MIT",
   "type": "module",
