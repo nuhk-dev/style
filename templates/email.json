@@ -1,0 +1,53 @@
+{
+  "$comment": "Inline styles for email, by element. Values are token names from tokens.json (or CSS keywords such as 0, auto, solid), never raw values. npm run build turns this into dist/email.js.",
+  "body": {
+    "margin": "0",
+    "padding": "s5",
+    "background": "bg",
+    "color": "fg",
+    "font-family": "body",
+    "font-size": "t-m",
+    "line-height": "lh-body"
+  },
+  "container": {
+    "max-width": "max-email",
+    "margin": "0 auto",
+    "background": "surface",
+    "border": "hairline solid line",
+    "border-radius": "r2",
+    "padding": "s5"
+  },
+  "heading": {
+    "margin": "0 0 s4",
+    "color": "fg",
+    "font-family": "display",
+    "font-size": "t-xl",
+    "font-weight": "w-bold",
+    "line-height": "lh-heading"
+  },
+  "text": {
+    "margin": "0 0 s4"
+  },
+  "button": {
+    "display": "inline-block",
+    "padding": "s2 s4",
+    "background": "accent",
+    "color": "on-accent",
+    "border-radius": "r1",
+    "font-weight": "w-medium",
+    "text-decoration": "none"
+  },
+  "link": {
+    "color": "accent"
+  },
+  "footer": {
+    "margin": "s5 0 0",
+    "color": "muted",
+    "font-size": "t-s",
+    "line-height": "lh-body"
+  },
+  "muted": {
+    "color": "muted",
+    "font-size": "t-s"
+  }
+}
