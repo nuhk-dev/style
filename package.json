@@ -1,7 +1,7 @@
 {
   "name": "@nuhk-dev/style",
   "version": "0.2.0",
-  "description": "The master style guide for Nuhk: tokens, generated CSS, theme and email styles, and the style check.",
+  "description": "The master style guide for Nuhk: tokens, generated CSS, theme and email styles, the spook, and the style check.",
   "license": "MIT",
   "type": "module",
   "engines": {
@@ -21,6 +21,11 @@
       "types": "./dist/email.d.ts",
       "default": "./dist/email.js"
     },
+    "./spook": {
+      "types": "./dist/spook.d.ts",
+      "default": "./dist/spook.js"
+    },
+    "./spook/*.svg": "./dist/spook/*.svg",
     "./tokens.json": "./tokens.json",
     "./package.json": "./package.json"
   },
@@ -29,11 +34,12 @@
     "bin",
     "lib",
     "templates",
+    "art",
     "tokens.json",
     "LAYOUT.md"
   ],
   "scripts": {
     "build": "node scripts/build.mjs",
-    "test": "node --test test/*.test.mjs && node bin/nuhk-style-check.mjs templates bin lib scripts"
+    "test": "node --test test/*.test.mjs && node bin/nuhk-style-check.mjs templates art bin lib scripts"
   }
 }
