@@ -1,6 +1,6 @@
 {
   "name": "@nuhk-dev/style",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "The master style guide for Nuhk: tokens, generated CSS, theme and email styles, and the style check.",
   "license": "MIT",
   "type": "module",
@@ -12,6 +12,7 @@
   },
   "exports": {
     "./tokens.css": "./dist/tokens.css",
+    "./media.css": "./dist/media.css",
     "./theme": {
       "types": "./dist/theme.d.ts",
       "default": "./dist/theme.js"

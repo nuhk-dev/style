@@ -1,0 +1,10 @@
+.a { width: 600px; }
+@media (min-width: 1000px) {
+  .b { gap: var(--s2); }
+}
+@container (min-width: 600px) {
+  .c { gap: var(--s2); }
+}
+@media (min-width: 37.5rem) {
+  .d { gap: var(--s2); }
+}

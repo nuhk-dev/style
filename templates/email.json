@@ -14,7 +14,7 @@
     "margin": "0 auto",
     "background": "surface",
     "border": "hairline solid line",
-    "border-radius": "r2",
+    "border-radius": "r-l",
     "padding": "s5"
   },
   "heading": {
@@ -22,19 +22,21 @@
     "color": "fg",
     "font-family": "display",
     "font-size": "t-xl",
-    "font-weight": "w-bold",
-    "line-height": "lh-heading"
+    "font-weight": "w-heavy",
+    "line-height": "lh-tight",
+    "letter-spacing": "ls-heading"
   },
   "text": {
     "margin": "0 0 s4"
   },
   "button": {
     "display": "inline-block",
-    "padding": "s2 s4",
+    "padding": "0 s4",
+    "line-height": "tap",
     "background": "accent",
     "color": "on-accent",
-    "border-radius": "r1",
-    "font-weight": "w-medium",
+    "border-radius": "r-m",
+    "font-weight": "w-semibold",
     "text-decoration": "none"
   },
   "link": {
